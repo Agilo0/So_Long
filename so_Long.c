@@ -6,11 +6,11 @@
 /*   By: alounici <alounici@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/03/21 21:17:27 by alounici          #+#    #+#             */
-/*   Updated: 2026/06/08 20:44:15 by alounici         ###   ########.fr       */
+/*   Updated: 2026/06/08 21:08:33 by alounici         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "mlx/mlx.h"
+#include "mlx.h"
 #include "so_long.h"
 #include <stdlib.h>
 #include <string.h>
